@@ -1,4 +1,4 @@
-Voici une description des principaux fichiers de notre application :
+Voici une description des fichiers qui gèrent le fonctionnement de notre application :
 
 # Controller.js : 
 Le contrôleur va demander au modèle les données, les analyser, prendre des décisions et renvoyer le texte à afficher à la vue.
