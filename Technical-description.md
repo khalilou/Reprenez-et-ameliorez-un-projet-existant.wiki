@@ -3,8 +3,8 @@ Voici une description des principaux fichiers de notre application :
 # Controller.js : 
 Le contrôleur va demander au modèle les données, les analyser, prendre des décisions et renvoyer le texte à afficher à la vue.
 Ce fichier est constituer de plusieurs fonctions, voici une description de son fonctionnement : 
-* Controller: Crée un lien entre le modèle et la vue.
-* Controller.prototype.setView: Creates a link between the model and the view.
+* Controller: Creates a link between the model and the view.
+* Controller.prototype.setView: Loads and initializes the view.
 * Controller.prototype.showAll: Will get all items and display them in the todo-list.
 * Controller.prototype.showActive: Renders all active tasks.
 * Controller.prototype.showCompleted: Renders all completed tasks.
